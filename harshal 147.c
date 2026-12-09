@@ -2,10 +2,10 @@
 
 int main()
 {
-    int a, b, result;
+    int a, b,c, result;
 
-    printf("Enter two numbers: ");
-    scanf("%d %d", &a, &b);
+    printf("Enter three numbers: ");
+    scanf("%d %d", &a, &b,&c);
 
     result = a * b;
 
